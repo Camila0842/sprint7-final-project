@@ -20,7 +20,7 @@ usage.csv (usage): Actividad generada por los usuarios: llamadas, mensajes, dura
 
 ## 📂 Contenido del repositorio
 
-- `notebooks/everpeak_analysis.ipynb`
+- `notebooks/S7 Project-ConnectaTel.ipynb`
   → Notebook principal con limpieza, EDA, distribuciones, outliers y conclusiones.
 
 ## ▶ Cómo abrir el notebook en Google Colab
@@ -36,7 +36,7 @@ O:
 
 ## 📘 Cómo reproducir el análisis
 
-1. Abre `notebooks/everpeak_analysis.ipynb`
+1. Abre `notebooks/S7 Project-ConnectaTel.ipynb`
 2. Ejecuta las celdas en orden
 3. El notebook carga automáticamente el dataset desde `/data/` o desde un enlace público (según corresponda)
 
